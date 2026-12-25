@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-25T01:13:29.309368Z",
-  "count": 317,
+  "asOf": "2026-12-25T01:16:10.883420Z",
+  "count": 315,
   "events": [
     {
       "category": "電影",
@@ -236,24 +236,6 @@
       "title": "DXGRAVITY《設計引力》",
       "updatedAt": "2026-12-17T05:15:05.583Z",
       "venue": "深水埗通州街280號DX設計館1樓展覽廳"
-    },
-    {
-      "category": "展覽",
-      "description": "深水埗DX設計館舉行的「吃喝．玩樂」免費雙展，免費入場。",
-      "district": "深水埗",
-      "endDate": "2027-03-29",
-      "firstSeenAt": "2026-12-18T05:52:57.039Z",
-      "id": 620,
-      "origin": "search",
-      "performances": [],
-      "sourceName": "sc-hk.ulifestyle.com.hk",
-      "sourceUrl": "https://sc-hk.ulifestyle.com.hk/activity/detail/20119576?scroll=1&exclude=20114486&apponlyexclude=",
-      "startDate": "2026-11-19",
-      "startDateKnown": true,
-      "timeText": "周一、三至五 10:00-19:00",
-      "title": "DX設計館「吃喝．玩樂」免費雙展",
-      "updatedAt": "2026-12-18T05:52:57.039Z",
-      "venue": "DX設計館1樓及2樓"
     },
     {
       "category": "展覽",
@@ -1473,24 +1455,6 @@
       "title": "Snow-Much-Fun! 聖誕飄雪國",
       "updatedAt": "2026-12-21T10:23:24.507Z",
       "venue": "D2 Place ONE天台花園"
-    },
-    {
-      "category": "節慶",
-      "description": "海洋公園聖誕慶祝活動設Bulu Boo Joyful Garden及8米高Bulu Boo Sparkling Christmas Tree等節慶裝置。",
-      "district": "南區",
-      "endDate": "2027-01-10",
-      "firstSeenAt": "2026-12-17T05:15:05.583Z",
-      "id": 333,
-      "origin": "search",
-      "performances": [],
-      "sourceName": "www.oceanpark.com.hk",
-      "sourceUrl": "https://www.oceanpark.com.hk/en/a-day-at-the-park/events/winter-gala-christmas-2026",
-      "startDate": "2026-12-12",
-      "startDateKnown": true,
-      "timeText": "",
-      "title": "Wondrous Winter Gala - Christmas Celebration",
-      "updatedAt": "2026-12-24T00:40:10.018Z",
-      "venue": "香港海洋公園"
     },
     {
       "category": "節慶",
