@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-28T00:23:50.249Z",
-  "count": 295,
+  "asOf": "2026-12-28T13:01:33.774Z",
+  "count": 296,
   "events": [
     {
       "category": "展覽",
@@ -203,6 +203,24 @@
     },
     {
       "category": "節慶",
+      "description": "於尖沙咀海濱多個文化地標呈獻多媒體光影表演，結合投影映射、同步音樂及沉浸式故事，營造冬日星光音樂會與極光幻境氛圍。",
+      "district": "油尖旺",
+      "endDate": "2027-01-05",
+      "firstSeenAt": "2026-12-17T05:15:05.583Z",
+      "id": 602,
+      "origin": "search",
+      "performances": [],
+      "sourceName": "news.tvb.com",
+      "sourceUrl": "https://news.tvb.com/tc/1212030-聖誕好去處2026香港邊度最有聖誕氣氛精選好去處最新活動持續更新",
+      "startDate": "2026-11-18",
+      "startDateKnown": true,
+      "timeText": "下午6:00至晚上11:00",
+      "title": "香港冬日小鎮．尖沙咀",
+      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "venue": "香港文化中心、香港藝術館及香港太空館"
+    },
+    {
+      "category": "節慶",
       "description": "設光影表演、「精靈夜出動」戶外酒吧及聖誕市集，市集於12月24至27日中午12時至晚上9時舉行。",
       "district": "灣仔",
       "endDate": "2027-01-05",
@@ -236,24 +254,6 @@
       "title": "香港冬日小鎮·中環",
       "updatedAt": "2026-12-27T10:24:06.719Z",
       "venue": "中環皇后像廣場花園（南、北）"
-    },
-    {
-      "category": "節慶",
-      "description": "於尖沙咀海濱多個文化地標呈獻多媒體光影表演，結合投影映射、同步音樂及沉浸式故事，營造冬日星光音樂會與極光幻境氛圍。",
-      "district": "油尖旺",
-      "endDate": "2027-01-05",
-      "firstSeenAt": "2026-12-17T05:15:05.583Z",
-      "id": 602,
-      "origin": "search",
-      "performances": [],
-      "sourceName": "news.tvb.com",
-      "sourceUrl": "https://news.tvb.com/tc/1212030-聖誕好去處2026香港邊度最有聖誕氣氛精選好去處最新活動持續更新",
-      "startDate": "2026-11-18",
-      "startDateKnown": true,
-      "timeText": "下午6時至晚上11時；12月24至27日延長至凌晨1時",
-      "title": "香港冬日小鎮．尖沙咀",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
-      "venue": "香港文化中心、香港藝術館及香港太空館"
     },
     {
       "category": "展覽",
@@ -598,6 +598,24 @@
       "venue": "屯門市廣場1期1樓中央廣場"
     },
     {
+      "category": "展覽",
+      "description": "展出第三十六屆全港詩詞創作比賽的得獎作品，由康樂及文化事務署香港公共圖書館主辦。",
+      "district": "深水埗",
+      "endDate": "2026-12-29",
+      "firstSeenAt": "2026-12-17T05:15:05.583Z",
+      "id": 340,
+      "origin": "search",
+      "performances": [],
+      "sourceName": "www.youth.gov.hk",
+      "sourceUrl": "https://www.youth.gov.hk/tc/cultural-leisure/activities/85e76b00-2e23-4a59-a056-697c7d9977da",
+      "startDate": "2026-12-01",
+      "startDateKnown": true,
+      "timeText": "",
+      "title": "「第三十六屆全港詩詞創作比賽」得獎作品展覽",
+      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "venue": "荔枝角公共圖書館"
+    },
+    {
       "category": "節慶",
       "description": "以運動加音樂為核心，雲集DJ電音派對、極限運動賽事、廣東歌派對及維港海陸聖誕市集。",
       "district": "九龍城",
@@ -667,24 +685,6 @@
       "timeText": "",
       "title": "書籍介紹：減壓妙法",
       "updatedAt": "2026-12-24T02:27:03.405Z",
-      "venue": "荔枝角公共圖書館"
-    },
-    {
-      "category": "展覽",
-      "description": "展出第三十六屆全港詩詞創作比賽的得獎作品，由康樂及文化事務署香港公共圖書館主辦。",
-      "district": "深水埗",
-      "endDate": "2026-12-29",
-      "firstSeenAt": "2026-12-17T05:15:05.583Z",
-      "id": 340,
-      "origin": "search",
-      "performances": [],
-      "sourceName": "www.youth.gov.hk",
-      "sourceUrl": "https://www.youth.gov.hk/tc/cultural-leisure/activities/85e76b00-2e23-4a59-a056-697c7d9977da",
-      "startDate": "2026-12-01",
-      "startDateKnown": true,
-      "timeText": "",
-      "title": "「第三十六屆全港詩詞創作比賽」得獎作品展覽",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
       "venue": "荔枝角公共圖書館"
     },
     {
@@ -1035,7 +1035,7 @@
       "sourceUrl": "https://www.etnet.com.hk/www/tc/lifestyle/420394/聖誕好去處2026︱西九12米聖誕樹願望燈塔亮燈＋市集美食推介＋限定套票及優惠",
       "startDate": "2026-12-04",
       "startDateKnown": true,
-      "timeText": "星期一至五及元旦下午2時至晚上11時；12月31日中午12時至翌日凌晨1時",
+      "timeText": "星期一至五及元旦下午2時至晚上11時",
       "title": "AIA呈獻：西九聖誕2026",
       "updatedAt": "2026-12-27T10:24:06.719Z",
       "venue": "西九文化區藝術公園海濱東草坪"
@@ -1406,6 +1406,24 @@
       "title": "2026古蹟周遊樂暨巡迴展覽-穿越北都",
       "updatedAt": "2026-12-25T01:17:02.000Z",
       "venue": "沙田公共圖書館"
+    },
+    {
+      "category": "展覽",
+      "description": "與文物保育專員辦事處合辦的古蹟周遊樂暨巡迴展覽，以「穿越北都」為題。",
+      "district": "東區",
+      "endDate": "2026-12-30",
+      "firstSeenAt": "2026-12-28T13:01:33.256Z",
+      "id": 11096,
+      "origin": "search",
+      "performances": [],
+      "sourceName": "www.youth.gov.hk",
+      "sourceUrl": "https://www.youth.gov.hk/tc/cultural-leisure/activities/8cf3d831-e480-4352-83b1-d17e5060a0b3",
+      "startDate": "2026-12-17",
+      "startDateKnown": true,
+      "timeText": "",
+      "title": "2026古蹟周遊樂暨巡迴展覽⸺穿越北都",
+      "updatedAt": "2026-12-28T13:01:33.256Z",
+      "venue": "柴灣公共圖書館"
     },
     {
       "category": "親子",
