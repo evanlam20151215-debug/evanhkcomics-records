@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29T02:27:16.712Z",
-  "count": 301,
+  "asOf": "2026-12-29T13:01:34.375Z",
+  "count": 304,
   "events": [
     {
       "category": "展覽",
@@ -150,7 +150,7 @@
     {
       "category": "節慶",
       "description": "太古廣場聖誕夜之夢主題打卡裝置。",
-      "district": "灣仔",
+      "district": "中西區",
       "endDate": "2027-01-03",
       "firstSeenAt": "2026-12-18T05:52:57.039Z",
       "id": 618,
@@ -774,6 +774,24 @@
     },
     {
       "category": "展覽",
+      "description": "「STEM + AI 世代與未來」活動系列的書籍介紹及主題書籍展覽。",
+      "district": "屯門",
+      "endDate": "2026-12-31",
+      "firstSeenAt": "2026-12-29T10:23:29.084Z",
+      "id": 12201,
+      "origin": "search",
+      "performances": [],
+      "sourceName": "event.aire.tw",
+      "sourceUrl": "https://event.aire.tw/hk/new-territories?from=2026-12-28&to=2027-01-26&p=3",
+      "startDate": "2026-12-01",
+      "startDateKnown": true,
+      "timeText": "",
+      "title": "「STEM + AI 世代與未來」主題書籍展覽",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
+      "venue": "屯門公共圖書館"
+    },
+    {
+      "category": "展覽",
       "description": "簡介「香港記憶」的展覽，由康樂及文化事務署香港公共圖書館主辦。",
       "district": "東區",
       "endDate": "2026-12-31",
@@ -1351,7 +1369,7 @@
       "timeText": "",
       "title": "冬日藝賞閱讀角",
       "updatedAt": "2026-12-29T02:27:16.162Z",
-      "venue": "大埔文娛中心"
+      "venue": "大埔文娛中心大堂展覽場地"
     },
     {
       "category": "展覽",
@@ -1884,7 +1902,7 @@
       "sourceUrl": "https://kidsventurehk.com/blog/2026-tko-xmas-3",
       "startDate": "2026-12-24",
       "startDateKnown": false,
-      "timeText": "10:00起",
+      "timeText": "上午10時至晚上10時",
       "title": "姆明冬日暖心物語",
       "updatedAt": "2026-12-29T02:27:16.162Z",
       "venue": "PopCorn"
@@ -2058,6 +2076,42 @@
       "title": "香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會",
       "updatedAt": "2026-12-29T00:23:51.632Z",
       "venue": "香港文化中心"
+    },
+    {
+      "category": "節慶",
+      "description": "翩滙坊舉行Cover Cat聖誕活動。",
+      "district": "西貢",
+      "endDate": "2027-01-03",
+      "firstSeenAt": "2026-12-29T10:23:29.084Z",
+      "id": 12210,
+      "origin": "search",
+      "performances": [],
+      "sourceName": "kidsventurehk.com",
+      "sourceUrl": "https://kidsventurehk.com/blog/2026-tko-xmas-2",
+      "startDate": "2026-12-29",
+      "startDateKnown": false,
+      "timeText": "",
+      "title": "Cover Cat",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
+      "venue": "翩滙坊"
+    },
+    {
+      "category": "工作坊",
+      "description": "PopWalk親子DIY活動，於星期六、日及公眾假期舉行，需以消費換領參加。",
+      "district": "西貢",
+      "endDate": "2027-01-03",
+      "firstSeenAt": "2026-12-29T10:23:29.084Z",
+      "id": 12211,
+      "origin": "search",
+      "performances": [],
+      "sourceName": "kidsventurehk.com",
+      "sourceUrl": "https://kidsventurehk.com/blog/2026-tko-xmas-2",
+      "startDate": "2026-12-29",
+      "startDateKnown": false,
+      "timeText": "星期六、日及公眾假期中午12時至晚上8時",
+      "title": "親子DIY",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
+      "venue": "PopWalk"
     },
     {
       "category": "工作坊",
