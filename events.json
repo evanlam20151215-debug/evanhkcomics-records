@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29T13:01:34.375Z",
-  "count": 304,
+  "asOf": "2026-12-30T00:23:50.652Z",
+  "count": 302,
   "events": [
     {
       "category": "展覽",
@@ -72,7 +72,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "德國電影精選 2026-27 – 判決之下",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港電影資料館"
     },
     {
@@ -162,7 +162,7 @@
       "startDateKnown": true,
       "timeText": "上午10時至晚上10時",
       "title": "聖誕夜之夢",
-      "updatedAt": "2026-12-26T13:01:33.544Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "太古廣場"
     },
     {
@@ -180,7 +180,7 @@
       "startDateKnown": true,
       "timeText": "",
       "title": "A Disney Christmas",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "updatedAt": "2026-12-29T02:27:16.162Z",
       "venue": "香港迪士尼樂園度假區"
     },
     {
@@ -234,7 +234,7 @@
       "startDateKnown": true,
       "timeText": "週一至五16:00–23:30；週六日11:00–23:30",
       "title": "香港冬日小鎮·中環",
-      "updatedAt": "2026-12-29T02:27:16.162Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "中環皇后像廣場花園（南、北）"
     },
     {
@@ -252,7 +252,7 @@
       "startDateKnown": true,
       "timeText": "18:00–23:00（常規時間）",
       "title": "香港冬日小鎮．尖沙咀",
-      "updatedAt": "2026-12-29T02:27:16.162Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "香港文化中心、香港藝術館及香港太空館"
     },
     {
@@ -270,7 +270,7 @@
       "startDateKnown": true,
       "timeText": "光影表演18:00–22:00",
       "title": "香港冬日小鎮．銅鑼灣",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "updatedAt": "2026-12-29T02:27:16.162Z",
       "venue": "銅鑼灣恩平道一帶"
     },
     {
@@ -504,7 +504,7 @@
       "startDateKnown": true,
       "timeText": "上午10時至晚上10時",
       "title": "冰藍樂園 Rolling Xmas",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "新都會廣場L4露天廣場"
     },
     {
@@ -617,21 +617,21 @@
     },
     {
       "category": "展覽",
-      "description": "展出第三十六屆全港詩詞創作比賽的得獎作品，由康樂及文化事務署香港公共圖書館主辦。",
-      "district": "深水埗",
-      "endDate": "2026-12-29",
-      "firstSeenAt": "2026-12-17T05:15:05.583Z",
-      "id": 340,
+      "description": "「STEM + AI 世代與未來」活動系列的書籍介紹及主題書籍展覽。",
+      "district": "屯門",
+      "endDate": "2026-12-31",
+      "firstSeenAt": "2026-12-29T10:23:29.084Z",
+      "id": 12201,
       "origin": "search",
       "performances": [],
-      "sourceName": "www.youth.gov.hk",
-      "sourceUrl": "https://www.youth.gov.hk/tc/cultural-leisure/activities/85e76b00-2e23-4a59-a056-697c7d9977da",
+      "sourceName": "event.aire.tw",
+      "sourceUrl": "https://event.aire.tw/hk/new-territories?from=2026-12-28&to=2027-01-26&p=3",
       "startDate": "2026-12-01",
       "startDateKnown": true,
       "timeText": "",
-      "title": "「第三十六屆全港詩詞創作比賽」得獎作品展覽",
-      "updatedAt": "2026-12-28T13:01:33.256Z",
-      "venue": "荔枝角公共圖書館"
+      "title": "「STEM + AI 世代與未來」主題書籍展覽",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
+      "venue": "屯門公共圖書館"
     },
     {
       "category": "節慶",
@@ -648,7 +648,7 @@
       "startDateKnown": true,
       "timeText": "",
       "title": "Welcome HOM紅磡新海濱嘉年華",
-      "updatedAt": "2026-12-18T10:23:30.316Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "紅磡新海濱"
     },
     {
@@ -688,6 +688,24 @@
       "venue": "上水公共圖書館"
     },
     {
+      "category": "節慶",
+      "description": "檢閱廣場設十二米高聖誕樹及璀璨燈飾，並有當代馬戲、現場樂韻和彩繪玻璃風格裝飾，免費入場。",
+      "district": "中西區",
+      "endDate": "2027-01-03",
+      "firstSeenAt": "2026-12-17T05:15:05.583Z",
+      "id": 326,
+      "origin": "search",
+      "performances": [],
+      "sourceName": "www.taikwun.hk（大館官方）",
+      "sourceUrl": "https://www.taikwun.hk/assets/uploads/press_entries/Aw2PKVa5-HKJC%20x%20Tai%20Kwun%20SGOJ%202026_Post%20Event_TC_FINAL.pdf",
+      "startDate": "2026-12-01",
+      "startDateKnown": true,
+      "timeText": "08:00-23:00",
+      "title": "馬會 x 大館「小心意．大眾樂2026」",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
+      "venue": "中環荷李活道10號大館"
+    },
+    {
       "category": "其他",
       "description": "荔枝角公共圖書館舉行的書籍介紹，主題為減壓妙法。",
       "district": "深水埗",
@@ -725,73 +743,6 @@
     },
     {
       "category": "展覽",
-      "description": "香港科學館常設展覽 · 共 2 場",
-      "district": "油尖旺",
-      "endDate": "2026-12-29",
-      "firstSeenAt": "2026-12-17T05:15:05.583Z",
-      "id": 200,
-      "origin": "urbtix",
-      "performances": [
-        {
-          "datetime": "2026-12-28 10:00",
-          "remark": "香港科學館常設展覽",
-          "title": "香港科學館常設展覽：十二月份展覽入場券",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15878&performanceId=70673"
-        },
-        {
-          "datetime": "2026-12-29 10:00",
-          "remark": "香港科學館常設展覽",
-          "title": "香港科學館常設展覽：十二月份展覽入場券",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15878&performanceId=70654"
-        }
-      ],
-      "sourceName": "城市售票網（康文署公開數據）",
-      "sourceUrl": "https://www.urbtix.hk/event-detail/15878",
-      "startDate": "2026-12-01",
-      "startDateKnown": true,
-      "timeText": "共 2 場，詳見場次",
-      "title": "香港科學館常設展覽：十二月份展覽入場券",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
-      "venue": "香港科學館"
-    },
-    {
-      "category": "節慶",
-      "description": "檢閱廣場設十二米高聖誕樹及璀璨燈飾，並有當代馬戲、現場樂韻和彩繪玻璃風格裝飾，免費入場。",
-      "district": "中西區",
-      "endDate": "2027-01-03",
-      "firstSeenAt": "2026-12-17T05:15:05.583Z",
-      "id": 326,
-      "origin": "search",
-      "performances": [],
-      "sourceName": "www.taikwun.hk（大館官方）",
-      "sourceUrl": "https://www.taikwun.hk/assets/uploads/press_entries/Aw2PKVa5-HKJC%20x%20Tai%20Kwun%20SGOJ%202026_Post%20Event_TC_FINAL.pdf",
-      "startDate": "2026-12-01",
-      "startDateKnown": true,
-      "timeText": "08:00-23:00",
-      "title": "馬會 x 大館「小心意．大眾樂2026」",
-      "updatedAt": "2026-12-24T00:40:10.018Z",
-      "venue": "中環荷李活道10號大館"
-    },
-    {
-      "category": "展覽",
-      "description": "「STEM + AI 世代與未來」活動系列的書籍介紹及主題書籍展覽。",
-      "district": "屯門",
-      "endDate": "2026-12-31",
-      "firstSeenAt": "2026-12-29T10:23:29.084Z",
-      "id": 12201,
-      "origin": "search",
-      "performances": [],
-      "sourceName": "event.aire.tw",
-      "sourceUrl": "https://event.aire.tw/hk/new-territories?from=2026-12-28&to=2027-01-26&p=3",
-      "startDate": "2026-12-01",
-      "startDateKnown": true,
-      "timeText": "",
-      "title": "「STEM + AI 世代與未來」主題書籍展覽",
-      "updatedAt": "2026-12-29T10:23:29.084Z",
-      "venue": "屯門公共圖書館"
-    },
-    {
-      "category": "展覽",
       "description": "簡介「香港記憶」的展覽，由康樂及文化事務署香港公共圖書館主辦。",
       "district": "東區",
       "endDate": "2026-12-31",
@@ -805,7 +756,7 @@
       "startDateKnown": true,
       "timeText": "",
       "title": "「香港記憶」簡介展覽",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "鰂魚涌公共圖書館"
     },
     {
@@ -828,25 +779,13 @@
     },
     {
       "category": "電影",
-      "description": "尋星探宇 3D · 共 5 場",
+      "description": "尋星探宇 3D · 共 3 場",
       "district": "油尖旺",
       "endDate": "2026-12-31",
       "firstSeenAt": "2026-12-17T05:15:05.583Z",
       "id": 281,
       "origin": "urbtix",
       "performances": [
-        {
-          "datetime": "2026-12-28 14:00",
-          "remark": "尋星探宇 3D",
-          "title": "尋星探宇 3D (12月2-31日)",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15994&performanceId=71312"
-        },
-        {
-          "datetime": "2026-12-28 18:30",
-          "remark": "尋星探宇 3D",
-          "title": "尋星探宇 3D (12月2-31日)",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15994&performanceId=71330"
-        },
         {
           "datetime": "2026-12-30 14:00",
           "remark": "尋星探宇 3D",
@@ -870,9 +809,9 @@
       "sourceUrl": "https://www.urbtix.hk/event-detail/15994",
       "startDate": "2026-12-02",
       "startDateKnown": true,
-      "timeText": "共 5 場，詳見場次",
+      "timeText": "共 3 場，詳見場次",
       "title": "尋星探宇 3D (12月2-31日)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
@@ -895,19 +834,13 @@
     },
     {
       "category": "電影",
-      "description": "極境亞洲之生命奇跡 · 共 2 場",
+      "description": "極境亞洲之生命奇跡",
       "district": "油尖旺",
       "endDate": "2026-12-30",
       "firstSeenAt": "2026-12-17T05:15:05.583Z",
       "id": 280,
       "origin": "urbtix",
       "performances": [
-        {
-          "datetime": "2026-12-28 17:00",
-          "remark": "極境亞洲之生命奇跡",
-          "title": "極境亞洲之生命奇跡 (12月2-31日)",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15993&performanceId=71270"
-        },
         {
           "datetime": "2026-12-30 17:00",
           "remark": "極境亞洲之生命奇跡",
@@ -919,32 +852,20 @@
       "sourceUrl": "https://www.urbtix.hk/event-detail/15993",
       "startDate": "2026-12-02",
       "startDateKnown": true,
-      "timeText": "共 2 場，詳見場次",
+      "timeText": "17:00",
       "title": "極境亞洲之生命奇跡 (12月2-31日)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
       "category": "展覽",
-      "description": "窗外是藍星之太空旅行 · 共 5 場",
+      "description": "窗外是藍星之太空旅行 · 共 3 場",
       "district": "油尖旺",
       "endDate": "2026-12-31",
       "firstSeenAt": "2026-12-17T05:15:05.583Z",
       "id": 279,
       "origin": "urbtix",
       "performances": [
-        {
-          "datetime": "2026-12-28 15:30",
-          "remark": "窗外是藍星之太空旅行",
-          "title": "窗外是藍星之太空旅行 (12月2-31日)",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15992&performanceId=71211"
-        },
-        {
-          "datetime": "2026-12-28 20:00",
-          "remark": "窗外是藍星之太空旅行",
-          "title": "窗外是藍星之太空旅行 (12月2-31日)",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15992&performanceId=71228"
-        },
         {
           "datetime": "2026-12-30 15:30",
           "remark": "窗外是藍星之太空旅行",
@@ -968,26 +889,20 @@
       "sourceUrl": "https://www.urbtix.hk/event-detail/15992",
       "startDate": "2026-12-02",
       "startDateKnown": true,
-      "timeText": "共 5 場，詳見場次",
+      "timeText": "共 3 場，詳見場次",
       "title": "窗外是藍星之太空旅行 (12月2-31日)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
       "category": "展覽",
-      "description": "太空館展覽廳 · 共 2 場",
+      "description": "太空館展覽廳",
       "district": "油尖旺",
       "endDate": "2026-12-31",
       "firstSeenAt": "2026-12-17T05:15:05.583Z",
       "id": 278,
       "origin": "urbtix",
       "performances": [
-        {
-          "datetime": "2026-12-28 13:00",
-          "remark": "太空館展覽廳",
-          "title": "香港太空館展覽廳：十二月份展覽入場券",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15991&performanceId=71170"
-        },
         {
           "datetime": "2026-12-31 13:00",
           "remark": "太空館展覽廳",
@@ -999,9 +914,9 @@
       "sourceUrl": "https://www.urbtix.hk/event-detail/15991",
       "startDate": "2026-12-03",
       "startDateKnown": true,
-      "timeText": "共 2 場，詳見場次",
+      "timeText": "13:00",
       "title": "香港太空館展覽廳：十二月份展覽入場券",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
@@ -1350,26 +1265,8 @@
       "startDateKnown": true,
       "timeText": "共 16 場，詳見場次",
       "title": "五味人生 — 意大利風情",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港電影資料館"
-    },
-    {
-      "category": "展覽",
-      "description": "大埔公共圖書館於大埔文娛中心大堂展覽場地設置冬日藝賞閱讀角。",
-      "district": "大埔",
-      "endDate": "2026-12-29",
-      "firstSeenAt": "2026-12-29T02:27:16.162Z",
-      "id": 11537,
-      "origin": "search",
-      "performances": [],
-      "sourceName": "event.aire.tw",
-      "sourceUrl": "https://event.aire.tw/hk/new-territories?p=3",
-      "startDate": "2026-12-14",
-      "startDateKnown": true,
-      "timeText": "",
-      "title": "冬日藝賞閱讀角",
-      "updatedAt": "2026-12-29T02:27:16.162Z",
-      "venue": "大埔文娛中心大堂展覽場地"
     },
     {
       "category": "展覽",
@@ -1422,7 +1319,7 @@
       "startDateKnown": true,
       "timeText": "圖書館開放時間",
       "title": "2026古蹟周遊樂暨巡迴展覽-穿越北都",
-      "updatedAt": "2026-12-25T01:17:02.000Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "沙田公共圖書館"
     },
     {
@@ -1741,24 +1638,18 @@
       "startDateKnown": true,
       "timeText": "共 20 場，詳見場次",
       "title": "宏利保險隆重呈獻 About Life 劉德華巡迴演唱會－香港站",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港體育館"
     },
     {
       "category": "展覽",
-      "description": "香港科學館專題展覽及常設展覽；香港科學館專題展覽 · 共 3 場",
+      "description": "香港科學館專題展覽及常設展覽；香港科學館專題展覽 · 共 2 場",
       "district": "油尖旺",
       "endDate": "2026-12-30",
       "firstSeenAt": "2026-12-17T05:15:05.583Z",
       "id": 228,
       "origin": "urbtix",
       "performances": [
-        {
-          "datetime": "2026-12-28 10:00",
-          "remark": "香港科學館專題展覽及常設展覽",
-          "title": "香港科學館專題展覽「遇見海洋」及常設展覽（十二月）",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15927&performanceId=70787"
-        },
         {
           "datetime": "2026-12-29 10:00",
           "remark": "香港科學館專題展覽及常設展覽",
@@ -1776,9 +1667,9 @@
       "sourceUrl": "https://www.urbtix.hk/event-detail/15927",
       "startDate": "2026-12-18",
       "startDateKnown": true,
-      "timeText": "共 3 場，詳見場次",
+      "timeText": "共 2 場，詳見場次",
       "title": "香港科學館專題展覽「遇見海洋」及常設展覽（十二月）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港科學館"
     },
     {
@@ -1814,7 +1705,7 @@
       "startDateKnown": true,
       "timeText": "",
       "title": "AIA嘉年華2026",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "updatedAt": "2026-12-29T02:27:16.162Z",
       "venue": "中環海濱活動空間"
     },
     {
@@ -1904,7 +1795,7 @@
       "startDateKnown": false,
       "timeText": "上午10時至晚上10時",
       "title": "姆明冬日暖心物語",
-      "updatedAt": "2026-12-29T02:27:16.162Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "PopCorn"
     },
     {
@@ -2007,7 +1898,7 @@
       "startDateKnown": true,
       "timeText": "共 14 場，詳見場次",
       "title": "百老匯原版音樂劇《長靴皇后》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -2047,37 +1938,6 @@
       "venue": "香港仔海濱、鴨脷洲及赤柱"
     },
     {
-      "category": "音樂",
-      "description": "西樂團音樂 · 新年音樂會：愛與再會 · 共 2 場",
-      "district": "油尖旺",
-      "endDate": "2026-12-30",
-      "firstSeenAt": "2026-12-17T05:15:05.583Z",
-      "id": 90,
-      "origin": "urbtix",
-      "performances": [
-        {
-          "datetime": "2026-12-29 19:30",
-          "remark": "新年音樂會：愛與再會",
-          "title": "香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15028&performanceId=67400"
-        },
-        {
-          "datetime": "2026-12-30 19:30",
-          "remark": "新年音樂會：愛與再會",
-          "title": "香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會",
-          "url": "https://www.urbtix.hk/performance-detail?eventId=15028&performanceId=67505"
-        }
-      ],
-      "sourceName": "城市售票網（康文署公開數據）",
-      "sourceUrl": "https://www.urbtix.hk/event-detail/15028",
-      "startDate": "2026-12-29",
-      "startDateKnown": true,
-      "timeText": "共 2 場，詳見場次",
-      "title": "香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
-      "venue": "香港文化中心"
-    },
-    {
       "category": "節慶",
       "description": "翩滙坊舉行Cover Cat聖誕活動。",
       "district": "西貢",
@@ -2112,6 +1972,37 @@
       "title": "親子DIY",
       "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "PopWalk"
+    },
+    {
+      "category": "音樂",
+      "description": "西樂團音樂 · 新年音樂會：愛與再會 · 共 2 場",
+      "district": "油尖旺",
+      "endDate": "2026-12-30",
+      "firstSeenAt": "2026-12-17T05:15:05.583Z",
+      "id": 90,
+      "origin": "urbtix",
+      "performances": [
+        {
+          "datetime": "2026-12-29 19:30",
+          "remark": "新年音樂會：愛與再會",
+          "title": "香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=15028&performanceId=67400"
+        },
+        {
+          "datetime": "2026-12-30 19:30",
+          "remark": "新年音樂會：愛與再會",
+          "title": "香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=15028&performanceId=67505"
+        }
+      ],
+      "sourceName": "城市售票網（康文署公開數據）",
+      "sourceUrl": "https://www.urbtix.hk/event-detail/15028",
+      "startDate": "2026-12-29",
+      "startDateKnown": true,
+      "timeText": "共 2 場，詳見場次",
+      "title": "香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
+      "venue": "香港文化中心"
     },
     {
       "category": "工作坊",
@@ -2177,7 +2068,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "2026 Dynamic兒童歌舞劇 - 冬天故事：是誰偷走了許願大樹？",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "大埔文娛中心"
     },
     {
@@ -2202,7 +2093,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "志德如瑜景敏明輝",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -2227,7 +2118,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "新編粵劇〈慈航普渡觀世音〉",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -2252,7 +2143,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "漢服粵韻紫釵記",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西灣河文娛中心"
     },
     {
@@ -2277,7 +2168,7 @@
       "startDateKnown": true,
       "timeText": "19:45",
       "title": "獅子山下金曲情演唱會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "上環文娛中心"
     },
     {
@@ -2344,7 +2235,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "春天戲曲發展 粵劇《荷池影美》及《折子戲精選》－屯門大會堂場地夥伴計劃",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "屯門大會堂"
     },
     {
@@ -2385,7 +2276,7 @@
     },
     {
       "category": "電影",
-      "description": "尋星探宇 3D · 共 6 場",
+      "description": "尋星探宇 3D · 共 8 場",
       "district": "油尖旺",
       "endDate": "2027-01-31",
       "firstSeenAt": "2026-12-27T00:23:48.660Z",
@@ -2427,15 +2318,27 @@
           "remark": "尋星探宇 3D",
           "title": "尋星探宇 3D (1月1-31日)",
           "url": "https://www.urbtix.hk/performance-detail?eventId=16089&performanceId=71785"
+        },
+        {
+          "datetime": "2027-01-04 14:00",
+          "remark": "尋星探宇 3D",
+          "title": "尋星探宇 3D (1月1-31日)",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16089&performanceId=71750"
+        },
+        {
+          "datetime": "2027-01-04 18:30",
+          "remark": "尋星探宇 3D",
+          "title": "尋星探宇 3D (1月1-31日)",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16089&performanceId=71766"
         }
       ],
       "sourceName": "城市售票網（康文署公開數據）",
       "sourceUrl": "https://www.urbtix.hk/event-detail/16089",
       "startDate": "2027-01-01",
       "startDateKnown": true,
-      "timeText": "共 6 場，詳見場次",
+      "timeText": "共 8 場，詳見場次",
       "title": "尋星探宇 3D (1月1-31日)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
@@ -2466,7 +2369,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "新群英劇藝社: 端鳳鳴劇團 粵劇演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -2515,12 +2418,12 @@
       "startDateKnown": true,
       "timeText": "共 5 場，詳見場次",
       "title": "末日廿四",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
       "category": "電影",
-      "description": "極境亞洲之生命奇跡 · 共 9 場",
+      "description": "極境亞洲之生命奇跡 · 共 10 場",
       "district": "油尖旺",
       "endDate": "2027-01-31",
       "firstSeenAt": "2026-12-27T00:23:48.660Z",
@@ -2580,20 +2483,26 @@
           "remark": "極境亞洲之生命奇跡",
           "title": "極境亞洲之生命奇跡 (1月1-31日)",
           "url": "https://www.urbtix.hk/performance-detail?eventId=16088&performanceId=71740"
+        },
+        {
+          "datetime": "2027-01-04 17:00",
+          "remark": "極境亞洲之生命奇跡",
+          "title": "極境亞洲之生命奇跡 (1月1-31日)",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16088&performanceId=71701"
         }
       ],
       "sourceName": "城市售票網（康文署公開數據）",
       "sourceUrl": "https://www.urbtix.hk/event-detail/16088",
       "startDate": "2027-01-01",
       "startDateKnown": true,
-      "timeText": "共 9 場，詳見場次",
+      "timeText": "共 10 場，詳見場次",
       "title": "極境亞洲之生命奇跡 (1月1-31日)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
       "category": "展覽",
-      "description": "窗外是藍星之太空旅行 · 共 6 場",
+      "description": "窗外是藍星之太空旅行 · 共 8 場",
       "district": "油尖旺",
       "endDate": "2027-01-31",
       "firstSeenAt": "2026-12-27T00:23:48.660Z",
@@ -2635,15 +2544,27 @@
           "remark": "窗外是藍星之太空旅行",
           "title": "窗外是藍星之太空旅行 (1月1-31日)",
           "url": "https://www.urbtix.hk/performance-detail?eventId=16087&performanceId=71682"
+        },
+        {
+          "datetime": "2027-01-04 15:30",
+          "remark": "窗外是藍星之太空旅行",
+          "title": "窗外是藍星之太空旅行 (1月1-31日)",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16087&performanceId=71627"
+        },
+        {
+          "datetime": "2027-01-04 20:00",
+          "remark": "窗外是藍星之太空旅行",
+          "title": "窗外是藍星之太空旅行 (1月1-31日)",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16087&performanceId=71640"
         }
       ],
       "sourceName": "城市售票網（康文署公開數據）",
       "sourceUrl": "https://www.urbtix.hk/event-detail/16087",
       "startDate": "2027-01-01",
       "startDateKnown": true,
-      "timeText": "共 6 場，詳見場次",
+      "timeText": "共 8 場，詳見場次",
       "title": "窗外是藍星之太空旅行 (1月1-31日)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
@@ -2680,12 +2601,12 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "鑼鼓喧天．藝萃元朗 — 唐滌生名劇選 《洛神》《帝女花》《再世紅梅記》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "元朗劇院"
     },
     {
       "category": "展覽",
-      "description": "太空館展覽廳 · 共 3 場",
+      "description": "太空館展覽廳 · 共 4 場",
       "district": "油尖旺",
       "endDate": "2027-01-31",
       "firstSeenAt": "2026-12-27T00:23:48.660Z",
@@ -2709,20 +2630,26 @@
           "remark": "太空館展覽廳",
           "title": "香港太空館展覽廳：一月份展覽入場券",
           "url": "https://www.urbtix.hk/performance-detail?eventId=16082&performanceId=71592"
+        },
+        {
+          "datetime": "2027-01-04 13:00",
+          "remark": "太空館展覽廳",
+          "title": "香港太空館展覽廳：一月份展覽入場券",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16082&performanceId=71579"
         }
       ],
       "sourceName": "城市售票網（康文署公開數據）",
       "sourceUrl": "https://www.urbtix.hk/event-detail/16082",
       "startDate": "2027-01-01",
       "startDateKnown": true,
-      "timeText": "共 3 場，詳見場次",
+      "timeText": "共 4 場，詳見場次",
       "title": "香港太空館展覽廳：一月份展覽入場券",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
       "category": "展覽",
-      "description": "香港科學館專題展覽及常設展覽 · 共 3 場",
+      "description": "香港科學館專題展覽及常設展覽 · 共 4 場",
       "district": "油尖旺",
       "endDate": "2027-01-31",
       "firstSeenAt": "2026-12-27T00:23:48.660Z",
@@ -2746,20 +2673,26 @@
           "remark": "香港科學館專題展覽及常設展覽",
           "title": "香港科學館專題展覽「遇見海洋」及常設展覽（一月）",
           "url": "https://www.urbtix.hk/performance-detail?eventId=16083&performanceId=71604"
+        },
+        {
+          "datetime": "2027-01-04 10:00",
+          "remark": "香港科學館專題展覽及常設展覽",
+          "title": "香港科學館專題展覽「遇見海洋」及常設展覽（一月）",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16083&performanceId=71616"
         }
       ],
       "sourceName": "城市售票網（康文署公開數據）",
       "sourceUrl": "https://www.urbtix.hk/event-detail/16083",
       "startDate": "2027-01-01",
       "startDateKnown": true,
-      "timeText": "共 3 場，詳見場次",
+      "timeText": "共 4 場，詳見場次",
       "title": "香港科學館專題展覽「遇見海洋」及常設展覽（一月）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港科學館"
     },
     {
       "category": "展覽",
-      "description": "香港科學館常設展覽 · 共 3 場",
+      "description": "香港科學館常設展覽 · 共 4 場",
       "district": "油尖旺",
       "endDate": "2027-01-31",
       "firstSeenAt": "2026-12-27T00:23:48.660Z",
@@ -2783,15 +2716,21 @@
           "remark": "香港科學館常設展覽",
           "title": "香港科學館常設展覽：一月份展覽入場券",
           "url": "https://www.urbtix.hk/performance-detail?eventId=16079&performanceId=71558"
+        },
+        {
+          "datetime": "2027-01-04 10:00",
+          "remark": "香港科學館常設展覽",
+          "title": "香港科學館常設展覽：一月份展覽入場券",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16079&performanceId=71566"
         }
       ],
       "sourceName": "城市售票網（康文署公開數據）",
       "sourceUrl": "https://www.urbtix.hk/event-detail/16079",
       "startDate": "2027-01-01",
       "startDateKnown": true,
-      "timeText": "共 3 場，詳見場次",
+      "timeText": "共 4 場，詳見場次",
       "title": "香港科學館常設展覽：一月份展覽入場券",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港科學館"
     },
     {
@@ -2918,7 +2857,7 @@
       "startDateKnown": true,
       "timeText": "共 18 場，詳見場次",
       "title": "(AC) 電影節發燒友Cine Fan節目(1-2月)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港藝術中心"
     },
     {
@@ -2936,7 +2875,7 @@
       "startDateKnown": true,
       "timeText": "",
       "title": "「拒絕不良資訊」——認識《淫褻及不雅物品管制條例》展覽2026-27",
-      "updatedAt": "2026-12-27T10:24:06.719Z",
+      "updatedAt": "2026-12-29T10:23:29.084Z",
       "venue": "旺角海富商場地下中庭"
     },
     {
@@ -2961,7 +2900,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "反斗夢樂園 — 沙田節 ‧ 沙田文藝協會舞蹈周年匯演2026",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -2986,7 +2925,7 @@
       "startDateKnown": true,
       "timeText": "14:15",
       "title": "新群英劇藝社: 端鳳鳴劇團-折子戲專場",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -3017,7 +2956,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "春天戲曲發展 粵劇《春草闖堂》－屯門大會堂場地伙伴計劃",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "屯門大會堂"
     },
     {
@@ -3096,7 +3035,7 @@
       "startDateKnown": true,
       "timeText": "共 10 場，詳見場次",
       "title": "油麻地戲院場地伙伴計劃 – 優越新秀粵劇傳承計劃2026-27（演期五）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "油麻地戲院"
     },
     {
@@ -3121,7 +3060,7 @@
       "startDateKnown": true,
       "timeText": "14:30",
       "title": "2026社區文化大使－紫迎楓粵劇團「非．粵～夢工場：非遺大聯動」「『非．粵～星輝魚共戲』大匯演」",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "牛池灣文娛中心"
     },
     {
@@ -3146,7 +3085,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "AMG安柏冠名贊助路向無界同聲35周年演唱會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "荃灣大會堂"
     },
     {
@@ -3171,7 +3110,7 @@
       "startDateKnown": true,
       "timeText": "14:00",
       "title": "YONEX-SUNRISE 2026全港羽毛球錦標賽",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "伊利沙伯體育館"
     },
     {
@@ -3196,7 +3135,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "百味廚房 — 沙田節 ‧ 沙田合唱團周年演唱會2026",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -3221,7 +3160,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "香港青年交響樂團周年音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -3276,7 +3215,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "金紫荊劇團 粵劇演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -3301,7 +3240,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：太古輕鬆樂聚系列：杜博斯與魔幻的萊格管風琴",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -3350,7 +3289,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "青春梨園 · 戲聚東區",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西灣河文娛中心"
     },
     {
@@ -3393,7 +3332,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "「冬日開懷集」系列：鬼馬劇團《搗蛋四人組》(巴西)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "屯門大會堂"
     },
     {
@@ -3502,7 +3441,7 @@
       "startDateKnown": true,
       "timeText": "共 15 場，詳見場次",
       "title": "影畫早晨：風流見風度─謝賢電影魅力展",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港電影資料館"
     },
     {
@@ -3533,7 +3472,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "朱咪咪「又嚟開」慈善演唱會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "伊利沙伯體育館"
     },
     {
@@ -3576,7 +3515,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "東邊舞蹈團《芳延》– 牛池灣文娛中心場地伙伴計劃",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "牛池灣文娛中心"
     },
     {
@@ -3613,7 +3552,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "香港小交響樂團 — 《我的音樂日記》：麥萊叔叔的超級玩具王國",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -3668,7 +3607,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "(MC) 電影節發燒友Cine Fan節目(1-2月)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西九文化區"
     },
     {
@@ -3693,7 +3632,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "「冬日開懷集」系列：鬼馬劇團《搗蛋四人組》(巴西) 親子 小丑 x 形體 工作坊",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "屯門大會堂"
     },
     {
@@ -3718,7 +3657,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "2026-27東區文化節：琴鍵上的足尖舞",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西灣河文娛中心"
     },
     {
@@ -3749,7 +3688,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "ATOD International Hong Kong Competition 2027",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "大埔文娛中心"
     },
     {
@@ -3774,7 +3713,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "顧中作樂",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "牛池灣文娛中心"
     },
     {
@@ -3799,7 +3738,7 @@
       "startDateKnown": true,
       "timeText": "19:45",
       "title": "新年合唱音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -3824,7 +3763,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "柏思天籟周年音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "上環文娛中心"
     },
     {
@@ -3849,7 +3788,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "第四屆粵劇金紫荊頒獎典禮暨折子戲匯演",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -3874,7 +3813,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "草田合唱團68周年音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -3929,7 +3868,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "香港話劇團×新青年劇團︰《後阿Q正傳》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -3954,7 +3893,7 @@
       "startDateKnown": true,
       "timeText": "19:45",
       "title": "高正洋Live音樂會2027",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西灣河文娛中心"
     },
     {
@@ -3979,7 +3918,7 @@
       "startDateKnown": true,
       "timeText": "14:30",
       "title": "高正洋Live音樂會2027（加場）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西灣河文娛中心"
     },
     {
@@ -4004,7 +3943,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "楊習禮鋼琴演奏會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -4047,7 +3986,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "「冬日開懷集」系列：泡泡實驗室《玩轉太空泡泡Show》(澳洲) (香港大會堂)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -4084,7 +4023,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "無伴奏合唱示範講座系列：《聲．味俱全》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
@@ -4109,7 +4048,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：恒基兆業地產榮譽呈獻：郎朗鋼琴獨奏會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -4134,7 +4073,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "Joe Junior 樂壇六十載鑽禧演唱會 (香港大會堂)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -4165,7 +4104,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：貝托祺的布魯赫納七",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -4256,7 +4195,7 @@
       "startDateKnown": true,
       "timeText": "共 12 場，詳見場次",
       "title": "香港話劇團 : 《忘年》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "上環文娛中心"
     },
     {
@@ -4293,7 +4232,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "《博物館系列：來自文物的聲音》音樂會－沙田大會堂場地伙伴計劃",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -4342,7 +4281,7 @@
       "startDateKnown": true,
       "timeText": "共 5 場，詳見場次",
       "title": "滙豐保險承諾呈獻  香港舞蹈團大型舞劇《武道》––李小龍的有法與無限",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -4385,7 +4324,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "記憶之舟",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -4416,7 +4355,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港中樂團：胡司令與掌門人",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -4471,7 +4410,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "(IS3) 電影節發燒友Cine Fan節目(1-2月)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "英皇戲院 尖沙咀 iSQUARE"
     },
     {
@@ -4496,7 +4435,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "《黃河 · 梁祝》音樂會 (荃灣大會堂)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "荃灣大會堂"
     },
     {
@@ -4527,7 +4466,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "「冬日開懷集」系列：泡泡實驗室《玩轉太空泡泡Show》(澳洲) (大埔文娛中心)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "大埔文娛中心"
     },
     {
@@ -4552,7 +4491,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "任白名劇耀高山 蝶影紅梨記",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -4583,7 +4522,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "油麻地戲院場地伙伴計劃 – 優越新秀粵劇傳承計劃-2026-27新秀展演",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "油麻地戲院"
     },
     {
@@ -4608,7 +4547,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "《黃河 · 梁祝》音樂會 (元朗劇院)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "元朗劇院"
     },
     {
@@ -4639,7 +4578,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "「冬日開懷集」系列: 泡泡實驗室《玩轉太空泡泡Show》（澳洲）親子泡泡體驗工作坊",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "大埔文娛中心"
     },
     {
@@ -4664,7 +4603,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "「耳愛傳聲」21週年慈善演唱會 2027",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "伊利沙伯體育館"
     },
     {
@@ -4689,7 +4628,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "25週年\"銀禧\"音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -4714,7 +4653,7 @@
       "startDateKnown": true,
       "timeText": "14:15",
       "title": "粵藝承傳三十載",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -4739,7 +4678,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "艷陽天粵劇坊—玉簪記",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -4782,7 +4721,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "OnLux 呈獻 湯令山 Coliseum 演唱會2027",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港體育館"
     },
     {
@@ -4819,7 +4758,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "沙田戲劇滙演2026/2027",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -4874,7 +4813,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "「冬日開懷集」系列：保羅納尼劇團《芙烈達的奇幻旅程》(丹麥)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西灣河文娛中心"
     },
     {
@@ -4905,7 +4844,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "「國風國韻飄香江」中國歌劇舞劇院《垂虹別意．唐寅》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -4930,7 +4869,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "66|125 — 玩到返屋企二重奏音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -4967,7 +4906,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "城市當代舞蹈團—疊疊不休蔓蔓舞",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -4992,7 +4931,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "楊燕 再見舞台 演唱會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "伊利沙伯體育館"
     },
     {
@@ -5047,7 +4986,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "(PE7) 電影節發燒友Cine Fan節目(1-2月)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "PREMIERE ELEMENTS"
     },
     {
@@ -5084,7 +5023,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "Academy of Dance - Annual Show",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "大埔文娛中心"
     },
     {
@@ -5115,7 +5054,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "劍麟粵劇團 玉珮牽情",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -5140,7 +5079,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "香港中樂團：周、秦、漢、唐",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5165,7 +5104,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "2026社區文化大使－華夏音樂促進會「Fusion樂．快門賞香港」「Fusion．交響音樂會」總結音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "荃灣大會堂"
     },
     {
@@ -5190,7 +5129,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "香港話劇團 : 《忘年》(加場)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "上環文娛中心"
     },
     {
@@ -5215,7 +5154,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：渣打環球私人銀行榮譽呈獻：馬友友的艾爾加",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -5240,7 +5179,7 @@
       "startDateKnown": true,
       "timeText": "19:00",
       "title": "仁愛堂慈善籃球賽2027",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "伊利沙伯體育館"
     },
     {
@@ -5265,7 +5204,7 @@
       "startDateKnown": true,
       "timeText": "10:00",
       "title": "香港小交響樂團 — 第三屆香港國際指揮大賽（初賽）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5314,7 +5253,7 @@
       "startDateKnown": true,
       "timeText": "共 5 場，詳見場次",
       "title": "「再遇灣區．精品巡禮」系列：深圳歌劇舞劇院 — 舞劇《詠春》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -5357,7 +5296,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "如雅藝苑工作室—志逸良宵‧美濤粵劇團 粵劇演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -5382,7 +5321,7 @@
       "startDateKnown": true,
       "timeText": "10:00",
       "title": "香港小交響樂團 — 第三屆香港國際指揮大賽（準決賽首日）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5425,7 +5364,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "歲月如舞・始於一目",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -5450,7 +5389,7 @@
       "startDateKnown": true,
       "timeText": "10:00",
       "title": "香港小交響樂團 — 第三屆香港國際指揮大賽（準決賽次日）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5475,7 +5414,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：格拉斯與約翰．亞當斯生日快樂",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -5518,7 +5457,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "香港芭蕾舞團：海盜：破浪英雄！",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "屯門大會堂"
     },
     {
@@ -5549,7 +5488,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "2026-27年度「十八有藝－中西區社區演藝計劃」《維多利亞3.0》音樂劇培訓計劃－原創音樂劇《家庭．保育．大作戰》總結演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5574,7 +5513,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "肆 ‧ 言音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -5599,7 +5538,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港青年中樂團周年音樂會2027「中樂珍選」",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -5624,7 +5563,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "Music Mosaic: The Prelude",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5649,7 +5588,7 @@
       "startDateKnown": true,
       "timeText": "14:15",
       "title": "寶莉師友獻真情",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -5674,7 +5613,7 @@
       "startDateKnown": true,
       "timeText": "13:30",
       "title": "香港小交響樂團 — 第三屆香港國際指揮大賽（決賽）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5699,7 +5638,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "李祉欣小提琴獨奏會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5730,7 +5669,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "2027 春季音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5755,7 +5694,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "青苗40周年呈獻：「雅韻齊鳴」黄偉達、葉俙妏 胡琴、古箏音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5780,7 +5719,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：送馬迎羊新春盛會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -5817,7 +5756,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "保誠保險呈獻張家輝大娛樂騷",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港體育館"
     },
     {
@@ -5848,7 +5787,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "保誠保險呈獻張家輝大娛樂騷（加場）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港體育館"
     },
     {
@@ -5885,7 +5824,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "悅鳴劇藝坊 粵劇演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -5910,7 +5849,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "香港節日管樂團周年音樂會 2027 - 暮光月影",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -5935,7 +5874,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "眾樂樂粵劇折子戲分享",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -5972,7 +5911,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "粵劇特朗普7.0",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -5997,7 +5936,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：賽馬會齊奏音樂夢計劃︰賽馬會音樂巨匠系列：指揮大師杜達美：西蒙．玻利瓦爾交響樂團的貝多芬費黛里奧",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6022,7 +5961,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "魯斯泰姆 ‧ 海魯蒂諾夫鋼琴獨奏會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -6059,7 +5998,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "藍天藝術工作室 賀年粵劇渡新歲",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -6084,7 +6023,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港都會青少年室樂團 - 青少年音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6127,7 +6066,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "香港小交響樂團 — 寶寶愛音樂",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -6158,7 +6097,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "粵劇毛澤東",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -6183,7 +6122,7 @@
       "startDateKnown": true,
       "timeText": "16:15",
       "title": "香港口琴音樂中心 周年音樂會 2027",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6208,7 +6147,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "香港弦樂團室樂薈萃系列 中國銀行（香港）呈獻：樂繪中國・愛意沉香",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -6233,7 +6172,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "香港管弦樂團：賽馬會齊奏音樂夢計劃：賽馬會音樂巨匠系列： 指揮大師杜達美：羅密歐與茱麗葉",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6264,7 +6203,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "《愛在社區的故事》慈善音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6301,7 +6240,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "東昇粵劇團 粵劇演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -6332,7 +6271,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "關公月下釋貂蟬",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -6357,7 +6296,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "香港小交響樂團 — 雙簧管法式狂想",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -6382,7 +6321,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 香港賽馬會藝粹系列：劉曉禹與蒙特利爾交響樂團",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6413,7 +6352,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "大赤壁賦",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -6438,7 +6377,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 傑登．伊積-祖高與蒙特利爾交響樂團",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6475,7 +6414,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "HKAF - 德國多蒙特劇院芭蕾舞團——亞歷山大・艾克曼《仲夏夜之夢》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -6500,7 +6439,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "智良劇團/珊珊粵劇曲藝會—雛星融匯振梨園【經典名劇雙中篇】",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -6531,7 +6470,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "東邊舞蹈團《亞洲當代舞匯》– 牛池灣文娛中心場地伙伴計劃",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "牛池灣文娛中心"
     },
     {
@@ -6952,7 +6891,7 @@
       "startDateKnown": true,
       "timeText": "共 67 場，詳見場次",
       "title": "HKAF - 《羽火共舞：王羽佳鋼琴藝術沉浸音樂會》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西九文化區"
     },
     {
@@ -7331,7 +7270,7 @@
       "startDateKnown": true,
       "timeText": "共 60 場，詳見場次",
       "title": "HKAF - 九龍倉集團榮譽贊助深空同遊：《世外》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -7446,7 +7385,7 @@
       "startDateKnown": true,
       "timeText": "共 16 場，詳見場次",
       "title": "HKAF - 九龍倉集團榮譽贊助深空同遊：《島與群島》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -7819,7 +7758,7 @@
       "startDateKnown": true,
       "timeText": "共 59 場，詳見場次",
       "title": "HKAF - 九龍倉集團榮譽贊助深空同遊：全民遊樂場",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -8114,7 +8053,7 @@
       "startDateKnown": true,
       "timeText": "共 46 場，詳見場次",
       "title": "HKAF - 九龍倉集團榮譽贊助深空同遊：文明深觀",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -8439,7 +8378,7 @@
       "startDateKnown": true,
       "timeText": "共 51 場，詳見場次",
       "title": "HKAF - 九龍倉集團榮譽贊助深空同遊：自然之境",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -8464,7 +8403,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 傑登．伊積-祖高的鋼琴前奏曲",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -8495,7 +8434,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 岩洞侗族大歌隊與保加利亞伊娃四重唱",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港演藝學院"
     },
     {
@@ -8520,7 +8459,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "得勝讚美樂飄揚 生命凱歌高聲唱 2027聯合頌讚會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -8545,7 +8484,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "從巴黎到荷里活 - 荃灣大會堂場地伙伴計劃",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "荃灣大會堂"
     },
     {
@@ -8588,7 +8527,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "樂信呈獻 林子祥 葉蒨文 白頭到老《WE ARE ONE》 ENCORE - HONG KONG",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港體育館"
     },
     {
@@ -8619,7 +8558,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 劉卓昕與許登斯獨奏會——長夜有盡時",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "南蓮園池"
     },
     {
@@ -8644,7 +8583,7 @@
       "startDateKnown": true,
       "timeText": "14:30",
       "title": "春滿香江 樂頌回歸",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -8741,7 +8680,7 @@
       "startDateKnown": true,
       "timeText": "共 13 場，詳見場次",
       "title": "HKAF -  《阿Q正傳》（據德國海因版改編）",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -8784,7 +8723,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "HKAF -  音樂劇場《崔斯坦與伊索爾德》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -8815,7 +8754,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 極地探戈",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -8840,7 +8779,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "悅鳴花放喜羊羊折子戲",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -8871,7 +8810,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 羅馬尼亞錫比烏國家劇院《長夜漫漫路迢迢》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港演藝學院"
     },
     {
@@ -8896,7 +8835,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "北德鳥：普魯士國王的巴洛克作曲家",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -8927,7 +8866,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港藝術節及香港賽馬會慈善信託基金聯合呈獻無限亮2027：《靈魂相遇》爵士音樂會 –  傑斯拉爾．盧塞羅、朱肇階與摰友",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -8982,7 +8921,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "(TS2) 電影節發燒友Cine Fan節目(1-2月)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "英皇戲院 銅鑼灣 時代廣場"
     },
     {
@@ -9007,7 +8946,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 曾韻 X 韋子健——圓號及鋼琴音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -9050,7 +8989,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "春天實驗劇團 音樂劇《仙樂飄飄處處聞》－屯門大會堂場地伙伴計劃",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "屯門大會堂"
     },
     {
@@ -9081,7 +9020,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "羣豐劇團 粵劇演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -9106,7 +9045,7 @@
       "startDateKnown": true,
       "timeText": "17:00",
       "title": "香港中樂團：心樂集 - 青蔥篇",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "上環文娛中心"
     },
     {
@@ -9131,7 +9070,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "HKAF - 曾韻 X 韋子健——圓號與鋼琴的童話歷險記",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -9156,8 +9095,33 @@
       "startDateKnown": true,
       "timeText": "16:30",
       "title": "飛躍演奏香港:  銅聲木韻賀羊年",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "上環文娛中心"
+    },
+    {
+      "category": "戲曲",
+      "description": "粵劇 · 粵劇《李後主》",
+      "district": "元朗",
+      "endDate": "2027-03-01",
+      "firstSeenAt": "2026-12-30T00:23:50.266Z",
+      "id": 12628,
+      "origin": "urbtix",
+      "performances": [
+        {
+          "datetime": "2027-03-01 19:15",
+          "remark": "粵劇《李後主》",
+          "title": "粵劇《李後主》",
+          "url": "https://www.urbtix.hk/performance-detail?eventId=16060&performanceId=71483"
+        }
+      ],
+      "sourceName": "城市售票網（康文署公開數據）",
+      "sourceUrl": "https://www.urbtix.hk/event-detail/16060",
+      "startDate": "2027-03-01",
+      "startDateKnown": true,
+      "timeText": "19:15",
+      "title": "粵劇《李後主》",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
+      "venue": "元朗劇院"
     },
     {
       "category": "表演藝術",
@@ -9217,7 +9181,7 @@
       "startDateKnown": true,
       "timeText": "共 7 場，詳見場次",
       "title": "HKAF - 迷犬舞蹈劇場《最後一位哈姆雷特》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -9254,7 +9218,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "HKAF -  三年粵歷三百年．望 —《趙氏孤兒》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9285,7 +9249,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 加比奧澤木偶劇場《拉莫娜》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港藝術中心"
     },
     {
@@ -9328,7 +9292,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "HKAF - 賽馬會藝貫中西系列：《姊姊妹妹站起來》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港演藝學院"
     },
     {
@@ -9353,7 +9317,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "香港中樂團：中樂清唱劇《帝女花》— 為中樂團、旁白及六位歌者而作",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9390,7 +9354,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "香港藝術節及香港賽馬會慈善信託基金聯合呈獻無限亮2027：戴安拿．安塞爾莫《(不) 做自己》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西灣河文娛中心"
     },
     {
@@ -9421,7 +9385,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 加比奧澤木偶劇場《阿爾弗雷與薇奧列達》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港藝術中心"
     },
     {
@@ -9446,7 +9410,7 @@
       "startDateKnown": true,
       "timeText": "19:45",
       "title": "HKAF - 雷奈．雅各斯、巴．羅克樂團與蘇黎世合唱學院——巴赫 《聖約翰受難曲》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9471,7 +9435,7 @@
       "startDateKnown": true,
       "timeText": "20:15",
       "title": "TELOSIN Beauty Device 冠名贊助鍾嘉欣 A WALK TO REMEMBER 2027巡迴演唱會 香港站",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港體育館"
     },
     {
@@ -9502,7 +9466,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：港樂 x 港大繆思樂季：貝九之夜",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大學"
     },
     {
@@ -9527,7 +9491,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "二胡金曲欣賞",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港太空館"
     },
     {
@@ -9552,7 +9516,7 @@
       "startDateKnown": true,
       "timeText": "20:15",
       "title": "HKAF - 史蒂芬．伊瑟利斯大提琴獨奏會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -9577,7 +9541,7 @@
       "startDateKnown": true,
       "timeText": "19:15",
       "title": "鴛鴦劍底女兒香",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "沙田大會堂"
     },
     {
@@ -9614,7 +9578,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "HKAF - 羅伯特・利柏殊/機器神 x 紀堯姆・葛特/葛特舞蹈團 —— 舞劇《王子復仇記》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港演藝學院"
     },
     {
@@ -9669,7 +9633,7 @@
       "startDateKnown": true,
       "timeText": "共 6 場，詳見場次",
       "title": "HKAF -  羅伯特・威爾遜《烏布王》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9700,7 +9664,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 斯洛文尼亞盧布爾雅那國家歌劇及芭蕾舞劇院 —— 小約翰．史特勞斯 《蝙蝠》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9725,7 +9689,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 韓經arte愛樂樂團 X SM Classics：K-pop音樂會 (客席歌手：厲旭)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9750,7 +9714,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "香港中樂團：心樂集",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "上環文娛中心"
     },
     {
@@ -9787,7 +9751,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "香港藝術節及香港賽馬會慈善信託基金聯合呈獻無限亮2027：蕭凱恩 ╳ 張麗玲 ╳ 黃旨穎 ╳ 嚴頴欣《女途不設限》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -9818,7 +9782,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港藝術節及香港賽馬會慈善信託基金聯合呈獻無限亮2027：跨躍舞蹈團《究極舞偽》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "東九文化中心"
     },
     {
@@ -9843,7 +9807,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 韓經arte愛樂樂團 X SM Classics：K-pop音樂會 (客席歌手：WENDY)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9874,7 +9838,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "NAGA吉他 香港臻選音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "青年廣場"
     },
     {
@@ -9899,7 +9863,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "一起彈奏結他音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -9936,7 +9900,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "龍駒琴絃閣—明駒粵劇團 粵劇演出",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "高山劇場"
     },
     {
@@ -9961,7 +9925,7 @@
       "startDateKnown": true,
       "timeText": "15:00",
       "title": "HKAF - 韓經arte愛樂樂團 X SM Classics：K-pop音樂會 (客席歌手：厲旭+WENDY)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -9986,7 +9950,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 拉爾夫．范拉特演奏基夫．謝利特《科隆音樂會》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -10011,7 +9975,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "HKAF - 萊比錫聖多馬合唱團與萊比錫布業大廳樂團——巴赫 《聖馬太受難曲》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10036,7 +10000,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 柳愛莎小提琴與張昊辰鋼琴演奏會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10061,7 +10025,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "HKAF - 阿斯塔納國家歌劇院芭蕾舞團——羅蘭．伯迪的《阿萊城姑娘》及《卡門》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10104,7 +10068,7 @@
       "startDateKnown": true,
       "timeText": "共 4 場，詳見場次",
       "title": "HKAF - 賽馬會創藝科媒系列：《移光換影》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -10153,7 +10117,7 @@
       "startDateKnown": true,
       "timeText": "共 5 場，詳見場次",
       "title": "HKAF - 賽馬會藝貫中西系列：《馬克白》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港演藝學院"
     },
     {
@@ -10190,7 +10154,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "HKAF - 中國工商銀行（亞洲）贊助香港藝術節閉幕演出：阿斯塔納國家歌劇院芭蕾舞團《斯巴達卡斯》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10215,7 +10179,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "HKAF - 京崑盛典——于魁智、李勝素聯袂中國戲曲學院演出：京劇名段演唱會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -10264,7 +10228,7 @@
       "startDateKnown": true,
       "timeText": "共 5 場，詳見場次",
       "title": "香港藝術節及香港賽馬會慈善信託基金聯合呈獻無限亮2027：少年舞團《視界》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "西九文化區"
     },
     {
@@ -10301,7 +10265,7 @@
       "startDateKnown": true,
       "timeText": "共 3 場，詳見場次",
       "title": "香港藝術節及香港賽馬會慈善信託基金聯合呈獻無限亮2027：比利時東尼浩斯劇院 / 比利時奧林匹克劇團《海鷗》",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10332,7 +10296,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "HKAF - 京崑盛典——于魁智、李勝素聯袂中國戲曲學院演出：京崑名劇展演",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -10357,7 +10321,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 管中萬象：陳瑋亮與林芍彬管風琴演奏會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10382,7 +10346,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "Joe Junior 樂壇六十載鑽禧演唱會 (香港文化中心)",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10407,7 +10371,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 香港小交響樂團 — Jazz, Classical & Everything in Between – feat. Cy Leo",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -10438,7 +10402,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：太古音樂大師系列：貝托祺的佛漢威廉士四",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10463,7 +10427,7 @@
       "startDateKnown": true,
       "timeText": "20:00",
       "title": "HKAF - 香港小交響樂團 — Jazz, Classical & Everything in Between – feat. Daniel Chu",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -10494,7 +10458,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：貝托祺的馬勒二",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10525,7 +10489,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：太古家＋賞系列：朱亨基的鋼琴・管弦樂團對戰",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "屯門大會堂"
     },
     {
@@ -10556,7 +10520,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：太古音樂大師系列：雷西與艾尼斯",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10587,7 +10551,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：向布拉姆斯致敬 ── 鋼琴協奏曲",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10612,7 +10576,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：向布拉姆斯致敬 ── 小提琴協奏曲",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10643,7 +10607,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：辻井伸行的蕭斯達高維契",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10674,7 +10638,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：赫德里希的巴格尼尼",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10705,7 +10669,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：太古輕鬆樂聚系列：黎卓宇的貝多芬",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10736,7 +10700,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：法國巴黎銀行財富管理榮譽呈獻：十八世紀音樂經典",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港大會堂"
     },
     {
@@ -10767,7 +10731,7 @@
       "startDateKnown": true,
       "timeText": "共 2 場，詳見場次",
       "title": "香港管弦樂團：樂季壓軸：沙華斯達與列維特",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10792,7 +10756,7 @@
       "startDateKnown": true,
       "timeText": "19:30",
       "title": "香港管弦樂團：上海巡演前音樂會：余隆的蕭斯達高維契七",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     },
     {
@@ -10817,9 +10781,9 @@
       "startDateKnown": true,
       "timeText": "17:00",
       "title": "香港管弦樂團：太古榮譽呈獻：慶祝回歸30載音樂會",
-      "updatedAt": "2026-12-29T00:23:51.632Z",
+      "updatedAt": "2026-12-30T00:23:50.266Z",
       "venue": "香港文化中心"
     }
   ],
-  "today": "2026-12-29"
+  "today": "2026-12-30"
 }
